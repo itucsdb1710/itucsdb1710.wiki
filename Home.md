@@ -2,4 +2,4 @@
 **********************
 DATABASE OF Restaurant Reviewer:
 
-![](http://i68.tinypic.com/vz9enm.jpg)
+![](http://i66.tinypic.com/nmi0ig.png)
